@@ -9,4 +9,8 @@ pip-tools==7.6.1
 radon==6.0.1
 reportlab==4.5.1
 ruff==0.16.3
-setuptools==83.0.0
+setuptools==84.1.0
+
+# Patched versions of transitive development-tool dependencies.
+filelock>=4.2.1
+msgpack>=1.2.3
